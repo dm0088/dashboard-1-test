@@ -10,7 +10,8 @@ import Modal from "../Modal/Modal";
 
 import { ChevronsLeft, ChevronsRight } from "lucide-react";
 import { useState, Fragment, useContext } from "react";
-import { WidgetContext } from "../../context/WidgetContext";
+
+import { WidgetContext  } from "../../context/WidgetContext";
 
 function Navigation({
   open,

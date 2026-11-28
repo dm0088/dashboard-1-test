@@ -18,7 +18,6 @@ function App() {
 
 function AppContent() {
   const [navOpen, setNavOpen] = useState(false);
-  const [timeoutValue, setTimeoutValue] = useState(30);
   const [theme, setTheme] = useState("light");
 
   useEffect(() => {
@@ -29,22 +28,16 @@ function AppContent() {
     setTheme((current) => (current === "light" ? "dark" : "light"));
   };
 
-  useEffect(() => {
-    console.log(timeoutValue);
-  }, [timeoutValue]);
-
   return (
     <div className={clsx("app", !navOpen && "nav-closed")}>
       <Navigation
         open={navOpen}
         onToggle={() => setNavOpen((o) => !o)}
-        timeoutValue={timeoutValue}
-        onTimerChange={setTimeoutValue}
         onThemeToggle={toggleTheme}
       />
 
       <div className="main">
-        <Widgets timeoutValue={timeoutValue} />
+        <Widgets/>
       </div>
     </div>
   );

@@ -49,14 +49,9 @@
    IFRAME
 ================================= */
 
-.ifr {
-  height: 100%;
-  width: 100%;
 
-  background-color: var(--color-bg);
-}
 
-.ifr iframe {
+iframe {
   display: block;
   height: 100%;
   width: 100%;
